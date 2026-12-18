@@ -1,0 +1,31 @@
+{
+  "name": "field-visit-app",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@react-native-community/netinfo": "12.0.1",
+    "expo": "~58.1.4",
+    "expo-sqlite": "~58.0.19",
+    "expo-status-bar": "~58.0.6",
+    "react": "19.3.0",
+    "react-native": "0.88.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "~19.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "node --import tsx --test src/services/syncService.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "private": true
+}
